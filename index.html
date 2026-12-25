@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Belajar guna AI dari kosong | E-book</title>
+<meta name="description" content="E-book PDF 55 muka untuk orang yang tak pandai kod. 50 arahan siap salin dan 3 projek dengan kod penuh.">
+<meta property="og:title" content="Belajar guna AI dari kosong"><meta property="og:description" content="55 muka, 50 arahan siap salin, 3 projek dengan kod penuh."><meta property="og:image" content="https://jombelajarai.github.io/m/kongsi.jpg"><meta property="og:url" content="https://jombelajarai.github.io/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#174f34">
+<link rel="icon" href="m/ikon.png"><link rel="preload" href="m/baloo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Baloo;src:url(m/baloo.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:Nunito;src:url(m/nunito-sans-latin-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(m/nunito-sans-latin-700-normal.woff2);font-weight:700;font-display:swap}
+:root{--hijau:#174f34;--merah:#c8321f;--kuning:#ffc93c;--krim:#fbf4e6;--dakwat:#22201c;--pudar:#5c5a4f;--garis:#dfd5bf}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--krim);color:var(--dakwat);font:17px/1.55 Nunito,system-ui,sans-serif;padding-bottom:84px}
+h1,h2,h3{font-family:Baloo,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(31px,5vw,44px);color:var(--hijau)}p{margin:0}img{display:block;max-width:100%;height:auto}a{color:inherit}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}section{padding:58px 0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:8px 24px;border-radius:12px;background:var(--merah);color:#fff;font:800 20px/1.2 Baloo,sans-serif;text-decoration:none;text-align:center}
+.btn:hover{background:#a92716}.btn.putih{background:#fff;color:var(--hijau);box-shadow:inset 0 0 0 2px var(--hijau)}.btn.putih:hover{background:#eef4ec}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--kuning);outline-offset:3px;border-radius:6px}
+/* hero */
+.atas{background:var(--hijau);color:#fff;padding:34px 0 0;overflow:hidden}
+.atas .w{display:grid;gap:26px}.atas h1{font-size:clamp(42px,8.2vw,74px)}.atas .s{font-size:19px;color:#dcebdc;margin-top:14px;max-width:33em}
+.sale{display:block;width:224px;margin:14px 0 18px -6px;text-decoration:none;color:var(--merah);animation:timbul .55s .35s cubic-bezier(.2,1.6,.4,1) both}
+.denyut{display:block;position:relative;animation:denyut 1.1s 1s ease-in-out infinite}.denyut svg{display:block;width:100%}
+.tk{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-7deg);font-family:Baloo;font-weight:800;line-height:1}
+.tk i,.tk em{font-style:normal}.tk i{font-size:23px;background:var(--merah);color:#fff;border-radius:6px;padding:6px 11px 3px}.tk b{font-size:43px;margin:9px 0 1px}.tk em{font-size:16.5px;color:var(--dakwat)}
+@keyframes timbul{from{transform:scale(0) rotate(-25deg)}to{transform:none}}@keyframes denyut{0%,100%{transform:scale(.93)}50%{transform:scale(1.07)}}
+.atas .btn{max-width:340px}.buku{width:min(76%,330px);margin:0 auto -70px;border-radius:6px 6px 0 0;box-shadow:0 0 0 4px #fff}
+/* arahan */
+.dua{display:grid;gap:14px;margin-top:22px}.sembang{border-radius:14px;padding:18px 18px 20px}.sembang small{display:block;font:800 16px Baloo;margin-bottom:6px}
+.lemah{background:#eee4cf;color:var(--pudar)}.kuat{background:var(--dakwat);color:#fdf6e6}.kuat small{color:var(--kuning)}.kuat p{font-size:18.5px}
+.lpd{margin-top:14px;color:var(--pudar)}
+/* projek */
+.pj{background:#fff}.pj ol{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:34px}.pj img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.pj h3{font-size:27px;margin:14px 0 4px}.pj li p{color:var(--pudar)}
+/* muka */
+.muka{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 20px 14px;margin:0 -20px;scrollbar-width:thin}
+.muka img{flex:0 0 min(70vw,290px);width:min(70vw,290px);scroll-snap-align:center;border-radius:6px;border:1px solid var(--garis);background:#fff}
+.isi{columns:2;column-gap:40px;margin:26px 0 0;padding:0;list-style:none}.isi li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--garis);font-weight:700}
+.isi li span{display:inline-block;width:76px;color:var(--merah);font:800 16px Baloo}
+/* sesuai */
+.ses{background:var(--hijau);color:#fff}.ses h2{color:#fff}.ses .g{display:grid;gap:28px;margin-top:22px}.ses h3{font-size:22px;color:var(--kuning);margin-bottom:8px}.ses ul{margin:0;padding-left:20px}.ses li{margin-bottom:7px}
+/* beli */
+.beli ol{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:22px;counter-reset:n}.beli li{counter-increment:n;padding-left:58px;position:relative}
+.beli li:before{content:counter(n);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--kuning);font:800 23px/43px Baloo;text-align:center}
+.beli h3{font-size:23px;padding-top:7px;margin-bottom:3px}.beli .btn{margin-top:12px;max-width:340px}.amaran{margin-top:26px;background:#fff;border-radius:12px;padding:15px 18px;font-size:16px}
+details{border-bottom:1px solid var(--garis);padding:15px 0}summary{cursor:pointer;font-weight:700;font-size:18px;min-height:28px}details p{margin-top:8px;color:var(--pudar)}
+footer{padding:26px 0 36px;font-size:14.5px;color:var(--pudar)}
+.lekat{position:fixed;inset:auto 0 0;background:#fffdf7;border-top:1px solid var(--garis);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px;z-index:5}
+.lekat div{flex:1;line-height:1.2;font-size:14px;color:var(--pudar)}.lekat b{display:block;font:800 24px/1 Baloo;color:var(--merah)}.lekat .btn{min-height:48px;font-size:18px;padding:6px 22px}
+@media(min-width:780px){body{padding-bottom:0;font-size:18px}.lekat{display:none}section{padding:84px 0}.atas{padding-top:64px}.atas .w{grid-template-columns:1.25fr .85fr;gap:56px;align-items:end}.atas .t{padding-bottom:70px}.sale{width:260px}.tk i{font-size:26px}.tk b{font-size:50px}.tk em{font-size:19px}.buku{width:100%;max-width:360px;margin:0 0 -90px auto}
+.dua{grid-template-columns:1fr 1.5fr}.pj ol{grid-template-columns:repeat(3,1fr);gap:26px}.ses .g{grid-template-columns:1fr 1fr;gap:56px}.muka img{flex-basis:300px;width:300px}.beli ol{grid-template-columns:repeat(3,1fr);gap:34px}.beli li{padding:56px 0 0}}
+@media(max-width:520px){.isi{columns:1}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sale,.denyut{animation:none}}
+</style></head><body>
+<header class="atas"><div class="w"><div class="t"><h1>Suruh AI buat kerja kau.</h1>
+<p class="s">E-book untuk orang yang tak pandai kod. 50 arahan siap salin, dan tiga projek dengan kod penuh. 55 muka, bahasa Melayu biasa.</p>
+<a class="sale" href="#beli" aria-label="Sale 30%: RM15.33 untuk 30 orang terawal. Tengok cara beli"><span class="denyut"><svg viewBox="0 0 200 200" aria-hidden="true"><polygon points="198.0,100.0 182.7,114.6 192.1,133.5 172.7,142.0 175.1,163.0 154.0,164.3 149.0,184.9 128.7,178.9 117.0,196.5 100.0,184.0 83.0,196.5 71.3,178.9 51.0,184.9 46.0,164.3 24.9,163.0 27.3,142.0 7.9,133.5 17.3,114.6 2.0,100.0 17.3,85.4 7.9,66.5 27.3,58.0 24.9,37.0 46.0,35.7 51.0,15.1 71.3,21.1 83.0,3.5 100.0,16.0 117.0,3.5 128.7,21.1 149.0,15.1 154.0,35.7 175.1,37.0 172.7,58.0 192.1,66.5 182.7,85.4" fill="#ffc93c"/><circle cx="100" cy="100" r="76" fill="none" stroke="#c8321f" stroke-width="2.5" stroke-dasharray="5 5"/></svg><span class="tk"><i>SALE 30%</i><b>RM15.33</b><em>30 orang terawal</em></span></span></a><a class="btn" href="#beli">Tengok cara beli</a></div>
+<img class="buku" src="m/kulit.webp" width="720" height="1021" alt="Kulit e-book: dua robot dan seorang lelaki berkain pelikat depan laptop"></div></header>
+<main>
+<section style="padding-top:62px"><div class="w"><h2>AI tak bodoh. Dia cuma tak tahu apa kau nak.</h2>
+<div class="dua"><div class="sembang lemah"><small>Arahan lemah</small><p>Tulis mesej minta bayar.</p></div>
+<div class="sembang kuat"><small>Arahan kuat</small><p>Tulis mesej WhatsApp kepada pelanggan lama yang lambat bayar invois dua minggu. Tiga ayat, sopan tapi tegas. Minta dia beri tarikh bayaran. Jangan ugut dan jangan sebut peguam.</p></div></div>
+<p class="lpd">Contoh dari muka 12. Dalam buku ada 50 arahan siap salin untuk kerja, bisnes kecil, belajar, rumah dan content.</p></div></section>
+<section class="pj"><div class="w"><h2>Tiga benda yang kau boleh bina sendiri</h2><ol>
+<li><img loading="lazy" src="m/p1.webp" width="900" height="675" alt="Lukisan 3D app jadual kerja pada telefon"><h3>App jadual kerja</h3><p>Data duduk dalam Google Sheet. App jadi muka depan yang senang ditekan.</p></li>
+<li><img loading="lazy" src="m/p2.webp" width="900" height="675" alt="Lukisan 3D dashboard jualan pada papan"><h3>Dashboard duit</h3><p>Jualan, invois dan siapa belum bayar, dalam satu skrin.</p></li>
+<li><img loading="lazy" src="m/p3.webp" width="900" height="675" alt="Lukisan 3D robot bot Telegram menjawab soalan jualan"><h3>Bot Telegram</h3><p>Tanya "jualan hari ni". Dia baca Sheet dan jawab.</p></li></ol></div></section>
+<section><div class="w"><h2>Tengok dalam buku</h2><div class="muka" tabindex="0" aria-label="Contoh muka surat, leret ke tepi">
+<img loading="lazy" src="m/h12.webp" width="520" height="736" alt="Muka 12: empat bahagian arahan"><img loading="lazy" src="m/h19.webp" width="520" height="736" alt="Muka 19: arahan untuk bisnes kecil"><img loading="lazy" src="m/h27.webp" width="520" height="736" alt="Muka 27: banding harga pelan Pro"><img loading="lazy" src="m/h38.webp" width="520" height="736" alt="Muka 38: langkah bina app jadual"><img loading="lazy" src="m/h46.webp" width="520" height="736" alt="Muka 46: langkah bina bot Telegram"></div>
+<ul class="isi"><li><span>Bab 1</span>AI tu nama besar</li><li><span>Bab 2</span>Pilih satu alat dulu</li><li><span>Bab 3</span>AI tak boleh baca fikiran</li><li><span>Bab 4</span>Salah, tapi yakin</li><li><span>Bab 5</span>50 arahan siap salin</li><li><span>Bab 6</span>Bila patut langgan Pro</li><li><span>Bab 7</span>MCP: soket untuk AI</li><li><span>Bab 8</span>Mula dengan masalah</li><li><span>Projek 1</span>App jadual kerja</li><li><span>Projek 2</span>Dashboard duit</li><li><span>Projek 3</span>Bot Telegram</li><li><span>Sambung</span>Pelan empat minggu</li></ul></div></section>
+<section class="ses"><div class="w"><h2>Untuk kau ke?</h2><div class="g"><div><h3>Sesuai kalau</h3><ul><li>Kau tak pernah tulis kod.</li><li>Kau ada kerja berulang yang bosan nak buat.</li><li>Kau dah cuba ChatGPT, tapi jawapan dia hambar.</li></ul></div><div><h3>Tak payah beli kalau</h3><ul><li>Kau memang programmer.</li><li>Kau cari cara cepat kaya guna AI.</li><li>Kau nak video, bukan buku.</li></ul></div></div></div></section>
+<section class="beli" id="beli"><div class="w"><h2>Cara beli</h2><ol>
+<li><h3>Mesej aku di TikTok</h3><p>Tulis "ebook". Aku bagi QR dan nombor akaun.</p><a class="btn" href="https://www.tiktok.com/@hzratfzail">Buka TikTok @hzratfzail</a></li>
+<li><h3>Bayar</h3><p>RM15.33 untuk 30 orang terawal. Simpan nombor rujukan.</p></li>
+<li><h3>Isi borang</h3><p>Aku semak bayaran, kemudian hantar PDF, kod dan fail arahan ke email kau.</p><a class="btn putih" href="https://forms.gle/EVnem5EESjbXnAnX6">Dah bayar, isi borang</a></li></ol>
+<p class="amaran">Nombor akaun hanya datang dari @hzratfzail. Aku tak akan minta PIN, OTP atau kata laluan bank.</p>
+<div style="margin-top:44px"><h2 style="font-size:31px">Soalan biasa</h2>
+<details><summary>Kena langgan AI berbayar ke?</summary><p>Tak. Versi percuma cukup untuk mula. Bab 6 ajar cara tahu bila berbaloi langgan.</p></details>
+<details><summary>Boleh baca dan buat guna telefon?</summary><p>Baca dan guna arahan, boleh. Untuk tiga projek, kau perlukan laptop dan akaun Google.</p></details>
+<details><summary>Apa yang aku dapat?</summary><p>PDF 55 muka, folder kod untuk tiga projek, dan fail teks 50 arahan yang senang disalin.</p></details>
+<details><summary>Buku ni ditulis guna AI ke?</summary><p>Draf teks, kod dan gambar 3D disediakan dengan bantuan AI. Ini juga ditulis dalam buku.</p></details></div></div></section>
+</main>
+<footer><div class="w">© 2026 Hazrat. Edisi 1, Disember 2026. ChatGPT, Google, Telegram dan nama lain milik syarikat masing-masing. Buku ni tiada kaitan rasmi dengan mereka.</div></footer>
+<div class="lekat"><div><b>RM15.33</b>30 orang terawal</div><a class="btn" href="#beli">Cara beli</a></div>
+</body></html>
